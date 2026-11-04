@@ -24,13 +24,16 @@
            color: #8a8178; font-size: 14px; }
 </style>
 <body>
-<!-- Version-specific policy for Nomdo 1.0, 1.1 and 1.2. Release draft; publication is recorded separately. -->
+<!-- Version-specific policy for Nomdo through 1.5. Publication is recorded separately. -->
 <p class="nav"><a href="index.html">← Support</a> · <a href="#ru">Русский</a></p>
 <h1>Privacy Policy</h1>
-<p class="upd">Nomdo. Updated 29 October 2026.</p>
+<p class="upd">Nomdo. Updated 4 November 2026.</p>
 
 <p>Nomdo does not require an account. Your personal recipe content stays on your device. Purchase information is processed separately. Usage analytics depends on the app version, as explained below.</p>
 
+<h2>Nomdo 1.5: recipe popularity</h2>
+<p>The public Popular collection uses observed saves to favorites from the last 30 days, accounting for later removals. Each pseudonymous installation contributes at most one vote per recipe. The public feed contains only recipe IDs, aggregate counts and publication dates; it does not expose user identifiers, sessions or personal favorites lists. Existing favorites are not uploaded to populate this ranking.</p>
+<p>After you install Nomdo 1.5 or later, opening a recipe from the public Nomdo catalog, adding it to favorites or removing it sends that recipe’s stable catalog ID with the existing usage event. We use these events to count openings and favorite actions for each recipe. The ID identifies a public recipe, not your own recipe text or photos. The full favorites list is not uploaded, and previously saved favorites are not automatically sent. Existing pseudonymous installation and session IDs and the 90-day usage-event retention continue to apply. Versions through 1.4 do not send the recipe ID, so their earlier actions cannot be assigned to individual dishes.</p>
 <h2>Nomdo 1.4: setup, reminders and sharing</h2>
 <p>Nomdo 1.4 keeps the analytics described for 1.2 below and adds a few events: that the first-launch setup was shown, which of its screens was reached, whether it was finished or skipped together with the number of matching breakfasts, that a morning or trial reminder was turned on or off, that a reminder notification was opened, and that the app asked iOS for a rating prompt. Your setup answers (what you want to change, cooking time, taste, foods you avoid, ingredients, servings and breakfast time), the reminder time and the breakfast a reminder names are not sent; they stay on your device.</p>
 <p>Reminders are local notifications that iOS schedules on your device; no push server is involved. Turn them off in the app under Settings › Reminders or in iOS Settings. The dish card you share is created on your device, and iOS sends it only to the app or recipient you choose. Saving it to Photos asks iOS for permission to add an image; Nomdo does not read your photo library.</p>
@@ -44,7 +47,7 @@
 <p><b>Nomdo 1.1:</b> RevenueCat and ActivationPal integration adds usage analytics and Apple Ads measurement after you install this version. It cannot reconstruct earlier app sessions or subscription-screen interactions. A first SDK launch may belong to an existing installation that has updated.</p>
 
 <h2>What stays on your device</h2>
-<p>Your ingredients, favorite breakfasts, setup answers, foods you avoid, reminder settings, personal recipes, photos and appearance preferences stay in the app’s protected container and are not sent to analytics services. Your selected app language is included in analytics context in versions 1.1 to 1.4. Breakfast matching and ingredient-name search work offline. If you choose to share a photo, iOS sends the selected image to the app or recipient you choose; that service has its own privacy practices. Device backups are controlled by your Apple settings.</p>
+<p>Your ingredients, setup answers, foods you avoid, reminder settings, personal recipes, photos and appearance preferences stay in the app’s protected container and are not sent to analytics services. Your full favorites list stays on your device; Nomdo 1.5 and later report individual favorite actions with a public catalog recipe ID as described above. Your selected app language is included in analytics context in versions 1.1 and later. Breakfast matching and ingredient-name search work offline. If you choose to share a photo, iOS sends the selected image to the app or recipient you choose; that service has its own privacy practices. Device backups are controlled by your Apple settings.</p>
 
 <h2>New breakfasts</h2>
 <p>The app downloads a shared public catalog and its pictures from our server. Catalog requests do not include your ingredients, favorites, personal recipes or photos. The server receives the network address needed to deliver a response. We do not keep access logs for these catalog requests.</p>
@@ -77,10 +80,13 @@
 
 <div lang="ru" id="ru">
 <h1>Политика конфиденциальности</h1>
-<p class="upd">Nomdo. Обновлено 29 октября 2026 года.</p>
+<p class="upd">Nomdo. Обновлено 4 ноября 2026 года.</p>
 
 <p>Для Nomdo не нужна учётная запись. Содержимое ваших личных рецептов хранится на устройстве. Сведения о покупках обрабатываются отдельно. Аналитика использования зависит от версии приложения — различия описаны ниже.</p>
 
+<h2>Nomdo 1.5: популярность рецептов</h2>
+<p>Общая подборка «Популярное» использует зарегистрированные добавления в избранное за последние 30 дней с учётом последующих удалений. Одна псевдонимная установка даёт не больше одного голоса за блюдо. Публичный файл содержит только ID блюд, суммарные количества и даты публикации; идентификаторы пользователей, сессии и личные списки избранного не публикуются. Старое избранное не загружается для заполнения рейтинга.</p>
+<p>После установки Nomdo 1.5 или более новой версии при открытии блюда из общего каталога Nomdo, добавлении или удалении его из избранного приложение передаёт постоянный ID этого блюда вместе с существующим событием использования. По этим событиям мы считаем открытия и действия с избранным для каждого рецепта. ID обозначает публичное блюдо, а не текст вашего личного рецепта или фотографию. Полный список избранного не выгружается; ранее сохранённые блюда автоматически не передаются. Прежние псевдонимные идентификаторы установки и сессии и срок хранения событий использования 90 дней сохраняются. Версии до 1.4 включительно не отправляют ID рецепта, поэтому их прежние действия нельзя распределить по конкретным блюдам.</p>
 <h2>Nomdo 1.4: знакомство, напоминания и карточки блюд</h2>
 <p>Nomdo 1.4 сохраняет аналитику, описанную ниже для версии 1.2, и добавляет несколько событий: показ знакомства при первом запуске, номер экрана, до которого вы дошли, завершение или пропуск вместе с числом подходящих завтраков, включение или выключение утреннего напоминания и напоминания о пробном периоде, открытие уведомления и запрос оценки у iOS. Ваши ответы при знакомстве (что хотите изменить, время на готовку, вкус, ограничения, продукты, число порций и время завтрака), время напоминания и названное в нём блюдо не передаются и остаются на устройстве.</p>
 <p>Напоминания — локальные уведомления, которые iOS планирует на вашем устройстве; push-сервер не используется. Отключить их можно в приложении: Настройки → «Напоминания», или в настройках iOS. Карточка блюда создаётся на устройстве, и iOS передаёт её только выбранному вами приложению или получателю. Для сохранения в «Фото» iOS спрашивает разрешение на добавление изображения; Nomdo не читает вашу медиатеку.</p>
@@ -94,7 +100,7 @@
 <p><b>Nomdo 1.1:</b> интеграция RevenueCat и ActivationPal добавляет аналитику использования и измерение Apple Ads после установки этой версии. Она не восстанавливает прежние сессии или действия на экране подписки. Первый запуск SDK может относиться к прежней установке, которая обновилась.</p>
 
 <h2>Что хранится на устройстве</h2>
-<p>Ваши продукты, избранные завтраки, ответы при знакомстве, ограничения в еде, настройки напоминаний, личные рецепты, фотографии и тема оформления сохраняются в защищённом контейнере приложения и не передаются в аналитику. Выбранный язык приложения входит в контекст аналитики версий с 1.1 по 1.4. Подбор завтраков и поиск названий продуктов работают без интернета. Если вы решите поделиться фотографией, iOS передаст выбранную картинку указанному вами приложению или получателю; у этого сервиса действуют свои правила конфиденциальности. Резервные копии устройства зависят от настроек Apple.</p>
+<p>Ваши продукты, ответы при знакомстве, ограничения в еде, настройки напоминаний, личные рецепты, фотографии и тема оформления сохраняются в защищённом контейнере приложения и не передаются в аналитику. Полный список избранного остаётся на устройстве; Nomdo 1.5 и более новые версии передают отдельные действия с избранным вместе с ID блюда общего каталога, как описано выше. Выбранный язык приложения входит в контекст аналитики версии 1.1 и более новых. Подбор завтраков и поиск названий продуктов работают без интернета. Если вы решите поделиться фотографией, iOS передаст выбранную картинку указанному вами приложению или получателю; у этого сервиса действуют свои правила конфиденциальности. Резервные копии устройства зависят от настроек Apple.</p>
 
 <h2>Новые завтраки</h2>
 <p>Приложение загружает общий публичный каталог и картинки с нашего сервера. Запросы каталога не содержат ваших продуктов, избранного, личных рецептов или фотографий. Сервер получает сетевой адрес, необходимый для доставки ответа. Журналы доступа для этих запросов мы не ведём.</p>
