@@ -49,8 +49,8 @@
   </ul>
 
   <h2>2. Anonymous Product Analytics (No Tracking, No PII)</h2>
-  <p>To improve app stability and onboarding usability, AntiFOMO may send strictly anonymous, unlinked product-interaction events (such as screens viewed, feature taps, and generic error categories) to EU-hosted PostHog (<code>eu.i.posthog.com</code>).</p>
-  <p>These events use a random app-generated installation identifier that is <strong>not linked to your identity</strong>, do not use IDFA or cross-app tracking (<code>NSPrivacyTracking = false</code>), and strictly exclude API keys, secrets, trade notes, exact balances, exact PnL amounts, email addresses, and all Apple Health / HealthKit data. We never sell your data and include zero third-party advertising SDKs.</p>
+  <p>To improve app stability and onboarding usability, AntiFOMO may send strictly anonymous, unlinked product-interaction events (such as screens viewed, feature taps, and generic error categories) to our own first-party analytics collector (no third-party behavioral analytics SDKs).</p>
+  <p>These events use a random app-generated installation identifier hashed on our server (<strong>not linked to your identity</strong>), are automatically deleted after 90 days, do not use IDFA or cross-app tracking (<code>NSPrivacyTracking = false</code>), and strictly exclude API keys, secrets, trade notes, exact balances, exact PnL amounts, email addresses, and all Apple Health / HealthKit data. We never sell your data and include zero third-party advertising SDKs.</p>
 
   <h2>3. In-App Purchases &amp; Subscription Validation</h2>
   <p>Subscriptions and lifetime purchases are processed directly by Apple via the App Store (StoreKit 2). AntiFOMO uses RevenueCat strictly with an anonymous app-generated identifier (not linked to your identity and not used for tracking) to verify active Pro entitlements and manage subscription state. We never receive or store your payment card or Apple ID credentials.</p>
@@ -81,8 +81,8 @@
     </ul>
 
     <h2>2. Обезличенная продуктовая аналитика (без трекинга и персональных данных)</h2>
-    <p>Чтобы повышать стабильность и удобство интерфейса, AntiFOMO может отправлять строго обезличенные, не привязанные к личности события взаимодействия (просмотры экранов, нажатия кнопок, обобщённые категории ошибок) в европейский кластер PostHog (<code>eu.i.posthog.com</code>).</p>
-    <p>Используется случайный идентификатор установки <strong>без привязки к личности</strong>, без IDFA и без межприложенческого трекинга (<code>NSPrivacyTracking = false</code>). В аналитику гарантированно не попадают API-ключи, заметки к сделкам, точные балансы, суммы PnL, адреса почты и любые данные Apple Health / HealthKit. Мы не продаём данные и не используем рекламные SDK.</p>
+    <p>Чтобы повышать стабильность и удобство интерфейса, AntiFOMO может отправлять строго обезличенные, не привязанные к личности события взаимодействия (просмотры экранов, нажатия кнопок, обобщённые категории ошибок) на наш собственный сервер аналитики (без сторонних SDK поведенческой аналитики).</p>
+    <p>Используется случайный идентификатор установки с хешированием на сервере (<strong>без привязки к личности</strong>), события автоматически удаляются через 90 дней, без IDFA и без межприложенческого трекинга (<code>NSPrivacyTracking = false</code>). В аналитику гарантированно не попадают API-ключи, заметки к сделкам, точные балансы, суммы PnL, адреса почты и любые данные Apple Health / HealthKit. Мы не продаём данные и не используем рекламные SDK.</p>
 
     <h2>3. Встроенные покупки и проверка подписки</h2>
     <p>Оплата подписок и разового доступа обрабатывается напрямую Apple через App Store (StoreKit 2). Для проверки активного статуса AntiFOMO Pro и учёта статуса подписки используется RevenueCat строго с анонимным идентификатором установки (без привязки к личности и без трекинга). Мы не получаем и не храним данные банковских карт или вашего Apple ID.</p>
