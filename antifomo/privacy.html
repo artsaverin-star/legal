@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy Policy — AntiFOMO</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      max-width: 720px; margin: 0 auto; padding: 40px 20px 80px;
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #16181a; background: #f8faf9;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #eef2f0; background: #0c0f0e; }
+      h1, h2 { color: #ffffff; }
+      footer, hr { border-color: #222926; }
+    }
+    .nav { margin: 0 0 20px; font-size: 15px; }
+    h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+    h2 { font-size: 20px; margin: 34px 0 10px; }
+    .upd { color: #6c7772; margin: 0 0 28px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin: 0 0 8px; }
+    a { color: #059669; }
+    @media (prefers-color-scheme: dark) { a { color: #34d399; } }
+    hr { border: 0; border-top: 1px solid #d7e0dc; margin: 52px 0 40px; }
+    footer {
+      margin-top: 52px; padding-top: 20px; border-top: 1px solid #d7e0dc;
+      color: #6c7772; font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <p class="nav"><a href="#ru">Русский</a> · <a href="index.html">Support</a> · <a href="terms.html">Terms of Use</a></p>
+
+  <h1>Privacy Policy</h1>
+  <p class="upd">AntiFOMO · Last updated December 1, 2026 · Developer: Iaroslav Saverin</p>
+
+  <p>AntiFOMO is private by default and requires no account or sign-in. Your trades, discipline rules, Apple Health metrics, and read-only exchange API keys stay on your device.</p>
+
+  <h2>1. Data Stored Only On-Device</h2>
+  <ul>
+    <li><strong>Read-only exchange API keys &amp; tokens:</strong> Stored exclusively in the encrypted Apple Keychain on your iPhone. Requests go directly from your device to the official exchange or brokerage APIs you choose (read-only endpoints only). AntiFOMO never uploads your API keys, secrets, tokens, or wallet credentials to any server operated by us.</li>
+    <li><strong>Trade journal, notes, rules &amp; cooling pauses:</strong> Stored locally on your iPhone (and synced privately to your paired Apple Watch via Apple WatchConnectivity).</li>
+    <li><strong>Apple Health &amp; Apple Watch (optional):</strong> If you grant permission, AntiFOMO reads Heart Rate, Heart Rate Variability (HRV), Respiratory Rate, Step Count, Sleep, and Workouts strictly on-device via Apple HealthKit to distinguish exercise from trading stress. <strong>HealthKit data never leaves your device</strong>, is never sent to analytics or external servers, is never used for advertising or marketing, and is never shared with third parties.</li>
+    <li><strong>Camera (optional):</strong> Used strictly locally on-device to scan QR codes when entering read-only exchange API keys. Camera frames are never saved or transmitted.</li>
+  </ul>
+
+  <h2>2. Anonymous Product Analytics (No Tracking, No PII)</h2>
+  <p>To improve app stability and onboarding usability, AntiFOMO may send strictly anonymous, unlinked product-interaction events (such as screens viewed, feature taps, and generic error categories) to EU-hosted PostHog (<code>eu.i.posthog.com</code>).</p>
+  <p>These events use a random app-generated installation identifier that is <strong>not linked to your identity</strong>, do not use IDFA or cross-app tracking (<code>NSPrivacyTracking = false</code>), and strictly exclude API keys, secrets, trade notes, exact balances, exact PnL amounts, email addresses, and all Apple Health / HealthKit data. We never sell your data and include zero third-party advertising SDKs.</p>
+
+  <h2>3. In-App Purchases &amp; Subscription Validation</h2>
+  <p>Subscriptions and lifetime purchases are processed directly by Apple via the App Store (StoreKit 2). AntiFOMO uses RevenueCat strictly with an anonymous app-generated identifier (not linked to your identity and not used for tracking) to verify active Pro entitlements and manage subscription state. We never receive or store your payment card or Apple ID credentials.</p>
+
+  <h2>4. Children’s Privacy</h2>
+  <p>AntiFOMO is a trading discipline utility not directed to children under 13, and we do not knowingly collect personal information from children.</p>
+
+  <h2>5. Deleting Your Data</h2>
+  <p>You can disconnect exchanges, remove manual trades, or uninstall AntiFOMO at any time to permanently erase all local data and Keychain credentials from your device. Uninstalling the app does not automatically cancel an active Apple subscription (cancel in iOS Settings → Apple ID → Subscriptions).</p>
+
+  <h2>6. Contact</h2>
+  <p>Questions, data access, or deletion requests: <a href="mailto:artsaverin@gmail.com">artsaverin@gmail.com</a>.</p>
+
+  <hr>
+
+  <div lang="ru" id="ru">
+    <h1>Политика конфиденциальности</h1>
+    <p class="upd">AntiFOMO · Обновлено 1 декабря 2026 года · Разработчик: Iaroslav Saverin</p>
+
+    <p>AntiFOMO создано приватным по умолчанию и не требует регистрации или аккаунта. Ваши сделки, правила дисциплины, показатели Apple Health и read-only API-ключи хранятся только на устройстве.</p>
+
+    <h2>1. Данные, которые хранятся только на устройстве</h2>
+    <ul>
+      <li><strong>API-ключи и токены бирж (только на чтение):</strong> хранятся исключительно в зашифрованном Apple Keychain на вашем iPhone. Запросы идут напрямую с вашего телефона на официальные серверы выбранных вами бирж и брокеров. AntiFOMO никогда не передаёт ваши ключи, секреты или токены на наши серверы.</li>
+      <li><strong>Дневник сделок, заметки, правила и паузы охлаждения:</strong> хранятся локально на вашем iPhone (и локально синхронизируются с вашими Apple Watch через Apple WatchConnectivity).</li>
+      <li><strong>Apple Health и Apple Watch (по желанию):</strong> если вы выдадите разрешение, AntiFOMO читает пульс, вариабельность пульса (HRV), частоту дыхания, шаги, сон и тренировки строго на устройстве через Apple HealthKit, чтобы отличать физическую нагрузку от торгового стресса. <strong>Данные HealthKit никогда не покидают устройство</strong>, не отправляются в аналитику или на внешние серверы, не используются для рекламы и не передаются третьим лицам.</li>
+      <li><strong>Камера (по желанию):</strong> используется исключительно локально для сканирования QR-кодов при добавлении read-only API-ключей бирж. Изображения не сохраняются и никуда не передаются.</li>
+    </ul>
+
+    <h2>2. Обезличенная продуктовая аналитика (без трекинга и персональных данных)</h2>
+    <p>Чтобы повышать стабильность и удобство интерфейса, AntiFOMO может отправлять строго обезличенные, не привязанные к личности события взаимодействия (просмотры экранов, нажатия кнопок, обобщённые категории ошибок) в европейский кластер PostHog (<code>eu.i.posthog.com</code>).</p>
+    <p>Используется случайный идентификатор установки <strong>без привязки к личности</strong>, без IDFA и без межприложенческого трекинга (<code>NSPrivacyTracking = false</code>). В аналитику гарантированно не попадают API-ключи, заметки к сделкам, точные балансы, суммы PnL, адреса почты и любые данные Apple Health / HealthKit. Мы не продаём данные и не используем рекламные SDK.</p>
+
+    <h2>3. Встроенные покупки и проверка подписки</h2>
+    <p>Оплата подписок и разового доступа обрабатывается напрямую Apple через App Store (StoreKit 2). Для проверки активного статуса AntiFOMO Pro и учёта статуса подписки используется RevenueCat строго с анонимным идентификатором установки (без привязки к личности и без трекинга). Мы не получаем и не храним данные банковских карт или вашего Apple ID.</p>
+
+    <h2>4. Удаление данных</h2>
+    <p>Вы можете в любой момент отключить биржи, удалить сделки внутри приложения или удалить AntiFOMO с iPhone — все локальные данные и ключи из Keychain будут удалены с устройства. Удаление приложения не отменяет активную подписку Apple (отмена выполняется в Настройках iPhone → Apple ID → Подписки).</p>
+
+    <h2>5. Контакты</h2>
+    <p>По вопросам конфиденциальности и удаления данных пишите на <a href="mailto:artsaverin@gmail.com">artsaverin@gmail.com</a>.</p>
+  </div>
+
+  <footer>AntiFOMO · <a href="index.html">Support</a> · Privacy Policy · <a href="terms.html">Terms of Use</a> · <a href="mailto:artsaverin@gmail.com">artsaverin@gmail.com</a></footer>
+</body>
+</html>
