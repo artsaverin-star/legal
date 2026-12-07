@@ -28,21 +28,24 @@
 <body>
 <p class="nav"><a href="index.html">← Support</a></p>
 <h1>Privacy Policy</h1>
-<p class="upd">Duotext. Updated 12 November 2026.</p>
+<p class="upd">Duotext. Updated 7 December 2026.</p>
 
-<p><b>Your books, translations and saved words stay on your device.</b> Limited purchase, usage and Apple Ads attribution data are described below.</p>
+<p><b>Your books, cached translations and saved words stay stored on your device.</b> Limited online translation processing (optional via Offline-only mode), purchase, usage and Apple Ads attribution data are described below.</p>
 
 <h2>What the app stores</h2>
 <ul>
-<li>books and texts you import: EPUB and TXT files, pasted text, articles saved by link;</li>
+<li>books and texts you import: EPUB, FB2, PDF and TXT files, pasted text, articles saved by link;</li>
 <li>translations the app makes for you, and your reading position;</li>
 <li>words you save, together with the sentences they came from;</li>
-<li>reading settings: theme, font, type size, translation mode.</li>
+<li>reading settings: theme, font, type size, translation mode, offline-only toggle.</li>
 </ul>
 <p>All of this is stored <b>locally on the device</b>, in the app's protected container. No account is required. From version 1.5.7, a separate analytics service operated by us receives only the limited events described below; it does not receive your reading content.</p>
 
-<h2>Translation happens on the device</h2>
-<p>Duotext translates with Apple's built-in translation system that runs on the device itself. The text of your books is <b>not sent to us or to any third-party service</b>. Language packs are downloaded to your device by iOS from Apple.</p>
+<h2>Book &amp; word translation</h2>
+<p>Bundled translations, previously saved chapters, and already-installed Apple Translation models on your device run locally without sending text over the network.</p>
+<p>From version 2.3, to support all world languages (including languages not available in Apple Translation) without blocking on system language pack downloads, Duotext uses online translation for other language pairs and for contextual word study cards. You can turn on <b>Offline only</b> at any time in Settings — no new passages will be sent to the server, while already-translated chapters and installed on-device models remain available offline.</p>
+<p>When online translation is active, Duotext sends only the tapped word or a small window of sentences around your current reading position to our translation service, which forwards the text to the <a href="https://openai.com/">OpenAI</a> API (<code>store: false</code>). Requests contain only the sentences or word to translate, source and target language codes, and a technical request identifier. Full book files, file paths, and import URLs are never uploaded. Under OpenAI's API policy, API data is not used to train models by default; abuse-monitoring logs may be retained by OpenAI for up to 30 days (<a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI — Your data</a>).</p>
+<p>Access and rate limits are verified using a signed Apple <code>AppTransaction</code>. Our translation server stores only a keyed cryptographic hash of the transaction owner and technical request metadata (request ID/hash, language pair, character and token counts, status). Source text is processed in memory only and never written to the database or logs; encrypted results are kept for up to 15 minutes solely to recover interrupted HTTP responses. Accepted translations are cached locally on your device and work offline thereafter.</p>
 
 <h2>Importing by link</h2>
 <p>When you save an article by link, the app downloads that page directly from the website you specified — the same way a browser would. No intermediary server of ours is involved.</p>
@@ -54,7 +57,7 @@
 <ul>
 <li>the app does not request your name, email or phone number; random app identifiers used for analytics are described below;</li>
 <li>the app does not display third-party advertising;</li>
-<li>we never sell your data, and we never share the content of your books, your translations or your saved words with anyone — limited purchase events, usage statistics and Apple Ads attribution data are described below;</li>
+<li>we never sell your data, and we never use or share your books, translations or saved words for advertising or model training — limited online translation processing, purchase events, usage statistics and Apple Ads attribution data are described in this policy;</li>
 <li>we do not track you across apps or websites.</li>
 </ul>
 
